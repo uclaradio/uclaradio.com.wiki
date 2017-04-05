@@ -1,1 +1,1 @@
-Welcome to the uclaradio wiki!
+Welcome to the UCLA Radio wiki! This is the place where we house most of our documentation and guides. You may also want to check out the [uclaradio readme](https://github.com/uclaradio/uclaradio/blob/master/README.md), which contains the more project specific information on setup and development.
