@@ -6,6 +6,10 @@ Atom’s linter plugin is called [linter](https://atom.io/packages/linter). Easy
 ## Sublime Setup
 For Sublime, there’s a plugin called [SublimeLinter](http://www.sublimelinter.com/en/latest/). Hopefully, you’re using [Package Control](https://packagecontrol.io) (and if you aren’t, you should probably [install](https://packagecontrol.io/installation) it!). You can just search `linter` and `SublimeLinter` should come up. Install it and restart Sublime.
 
+## Style
+
+Most of what linters catch are stylistic. You may want to check out our [style guide](https://github.com/uclaradio/style-guide) to get a feel for how we do things!
+
 ## Languages
 ### HTML
 For HTML, we use a linter called [HTMLHint](http://htmlhint.com). It's already installed as a dependency, but you’re going to need to install to corresponding HTMLHint plugin for your text editor. ([Atom](https://atom.io/packages/linter-htmlhint), [Sublime](https://packagecontrol.io/packages/SublimeLinter-contrib-htmlhint)) Be sure to read over their setup and installation docs.
