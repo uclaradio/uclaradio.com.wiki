@@ -8,19 +8,16 @@ For Sublime, there’s a plugin called [SublimeLinter](http://www.sublimelinter.
 
 ## Languages
 ### HTML
-For HTML, we use a linter called [HTMLHint](http://htmlhint.com). You can install it with the command:
-`npm install htmlhint -g`.
+For HTML, we use a linter called [HTMLHint](http://htmlhint.com). It's already installed as a dependency, but you’re going to need to install to corresponding HTMLHint plugin for your text editor. ([Atom](https://atom.io/packages/linter-htmlhint), [Sublime](https://packagecontrol.io/packages/SublimeLinter-contrib-htmlhint)) Be sure to read over their setup and installation docs.
 
-It’s configuration is stored in a file called `.htmlhintrc`.
-
-You’re also going to need to install to corresponding HTMLHint plugin for your text editor. ([Atom](https://atom.io/packages/linter-htmlhint), [Sublime](https://packagecontrol.io/packages/SublimeLinter-contrib-htmlhint)) Be sure to read over their setup and installation docs.
+And that's it! If you make an HTML no-no, you'll know! It’s configuration is stored in a file called `.htmlhintrc`.
 
 ### CSS/SASS
-The linter we use for these wonderful style sheet languages is [stylelint](https://stylelint.io). It, just like HTMLHint is installed via npm: `npm install -g stylelint`.
+The linter we use for these wonderful style sheet languages is [stylelint](https://stylelint.io). It, just like HTMLHint is already installed, but you need a plugin. ([Atom](https://atom.io/packages/linter-stylelint), [Sublime](https://packagecontrol.io/packages/SublimeLinter-contrib-stylelint))
 
-You also need the corresponding plugin. ([Atom](https://atom.io/packages/linter-stylelint), [Sublime](https://packagecontrol.io/packages/SublimeLinter-contrib-stylelint))
-
-Also, you’re gonna want to run the command `npm install`.
+It’s configuration is stored in a file called `.stylelint.js`.
 
 ### Javascript
-It’s called [ESLint](http://eslint.org/). Guess how it’s installed. That’s right, the node package manager. `npm install -g eslint`. ([Atom](https://atom.io/packages/linter-eslint), [Sublime](https://packagecontrol.io/packages/SublimeLinter-contrib-eslint))
+It’s called [ESLint](http://eslint.org/). Installed the same way. ([Atom](https://atom.io/packages/linter-eslint), [Sublime](https://packagecontrol.io/packages/SublimeLinter-contrib-eslint))
+
+Config is at `.eslint.js`
