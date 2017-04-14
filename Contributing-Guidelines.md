@@ -1,5 +1,9 @@
 Here at UCLA Radio, we strive to rapidly produce products without eschewing good coding practices or readability. Code review is one of the best ways to ensure this. Since we use GitHub to host all of our projects, our code review comes in the form of the [pull request](https://help.github.com/articles/about-pull-requests/).
 
+## Git
+
+GitHub revolves around this amazing piece of software called [git](https://git-scm.com). Git is what's known as a version control system, meaning that it tracks all changes we make to code. If you aren't familiar with git there are a lot of [great](https://try.github.io/levels/1/challenges/1) [resources](https://rogerdudler.github.io/git-guide/) to get you started--check them out, play around with it yourself, and then come back when you're feeling somewhat comfortable.
+
 ## The Pull Request Workflow
 
 All these commands confusing and/or annoying? You may want to consider a gui git client. There's a good list of them [here](https://git-scm.com/downloads/guis).
