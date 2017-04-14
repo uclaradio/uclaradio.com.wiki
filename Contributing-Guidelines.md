@@ -76,6 +76,7 @@ Pull request's will automatically update with any new changes you push to your b
 
 - Submit one pull request per feature; if you implement multiple features create multiple pull requests. (200-400 lines of code is a good max for a PR)
 - Review your code yourself (check out our reviewing suggestions) before submitting a PR.
+- Adhere to the [style guide](https://github.com/uclaradio/style-guide) (a linter really helps with this!).
 - Add documentation if necessary!
 
 ### Step 7
