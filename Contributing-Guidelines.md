@@ -56,7 +56,7 @@ $ git rebase master
 Push your branch
 
 ```
-$ git push feature-branch-name
+$ git push origin feature-branch-name
 ```
 
 ### Step 6
