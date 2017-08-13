@@ -1,96 +1,31 @@
 Here at UCLA Radio, we strive to rapidly produce products without eschewing good coding practices or readability. Code review is one of the best ways to ensure this. Since we use GitHub to host all of our projects, our code review comes in the form of the [pull request](https://help.github.com/articles/about-pull-requests/).
 
 ## Git
-
 GitHub revolves around this amazing piece of software called [git](https://git-scm.com). Git is what's known as a version control system, meaning that it tracks all changes we make to code. If you aren't familiar with git there are a lot of [great](https://try.github.io/levels/1/challenges/1) [resources](https://rogerdudler.github.io/git-guide/) to get you started--check them out, play around with it yourself, and then come back when you're feeling somewhat comfortable.
 
-## The Pull Request Workflow
+## Our Workflow
+There a a lot of git workflows out there: [GitHub flow](https://guides.github.com/introduction/flow/), [git flow](http://nvie.com/posts/a-successful-git-branching-model/), the [Gitlab flow](https://about.gitlab.com/2014/09/29/gitlab-flow/), etc. Our workflow takes some common elements of these but adapts it for the practicality of our needs. The basic ideas are as follows:
+1. `master` is our stable branch, and is what is in production.
+2. Any change to `master`--whether that be a new feature, refactor, or bug fix--is done by creating a separate branch off of `master` with the naming scheme `<your first name>/<descriptive-title-for-your-change>`. For example if Nathan were to add a feature making the site font comic sans, he would name it `nathan/comic-sans` or something similar. The goal is for anyone else browsing the branch to immediately know the change the branch is making.
+3. When you think a feature is ready for production and after you've tested and linted it, make a pull request.
+    - **Note:** Create individual pull requests for every feature you make. It helps the people reviewing your code and makes it easier to revert changes back if any bugs are introduced.
+4. After you make any changes requested on that pull request and get the infamous [LGTM](http://www.lgtm.in) from a Web Manager, you can [squash merge](https://git-scm.com/docs/git-merge#git-merge---squash) it into `master`. This should be done via GitHub.
+5. After your branch is merged, you can delete it, both locally and remotely.
 
-All these commands confusing and/or annoying? You may want to consider a gui git client. There's a good list of them [here](https://git-scm.com/downloads/guis).
+## The Workflow in Practice
+Let's be real, there are a lot of git commands. They're complicated and hard to remember. Luckily, [Git Town](http://www.git-town.com) makes our workflow extremely easy with just 4 commands. 
 
-### Step 1
+1. `git hack` creates a new branch off of `master`.
+2. `git commit` is the same as it was before. Git Town doesn't change anything.
+3. Instead of pushing commits to the remote copy of your new branch, run `git sync`. This pushes your commits, but also checks the remote for any changes to `master` and updates your branch accordingly.
+4. `git new-pull-request` makes it very easy to make that pull request when you're ready.
+5. Merging should be done via GitHub.
+6. You can also delete the remote copy of your branch via GitHub. To delete your local branch, run the command `git branch -d <your branch name>`.
 
-Ensure your `master` branch is up-to-date with the latest remote master branch:
 
-```
-$ git pull
-```
+## Commit Guidelines
 
-### Step 2
-
-Create a new branch of master for your feature:
-
-```
-$ git checkout -b feature-branch-name
-```
-
-### Step 3
-
-Add and commit your new changes
-
-```
-$ git add my/changed/files
-$ git commit
-```
-
-#### Commit Guidelines
-
-Writing good commit messages is important for collaborative development and maintainability. It will also help you out in the future when you revisit your code. Please refer to [The seven rules of a great Git commit message](https://chris.beams.io/posts/git-commit/#seven-rules) on the guidelines we strive to follow.
-
-### Step 4
-
-Use `git rebase` to sync your work with master
-
-```
-# First, update master with remote
-$ git checkout master
-$ git pull
-
-# Next, rebase your feature branch with master
-$ git checkout feature-branch-name
-$ git rebase master
-```
-
-### Step 5
-
-Push your branch
-
-```
-$ git push origin feature-branch-name
-```
-
-### Step 6
-
-Create a pull request. Your pull request should contain **at least** following content and adhere to the best practices detailed below:
-
-1. A title summarizing the feature/change you are adding
-2. A description of your feature. Include any important details about your implementation that the reviewers should know about.
-3. If possible, a picture of the new feature you added.
-4. Add reviewers! Good people to add are the web manager(s) and perhaps another team member if they're knowledgable about what you're adding/deleting/changing.
-
-The following [pull request](https://github.com/uclaradio/uclaradio/pull/69) is a good example of how your pull request should look like.
-
-Pull request's will automatically update with any new changes you push to your branch.
-
-#### Pull Request Best Practices
-
-- Submit one pull request per feature; if you implement multiple features create multiple pull requests. (200-400 lines of code is a good max for a PR)
-- Review your code yourself (check out our reviewing suggestions) before submitting a PR.
-- Adhere to the [style guide](https://github.com/uclaradio/style-guide) (a [linter](https://github.com/uclaradio/uclaradio/wiki/Linters:-A-Quick-Introduction-on-Making-Your-Code-Pretty) really helps with this!).
-- Add documentation if necessary!
-
-### Step 7
-
-Respond to all comments you get and then merge! You must address all comments made before getting the okay to merge. You are also the only person who can merge your pull request, this maintains accountability.
-
-After you merge, delete the branch from both GitHub and your local machine.
-
-```
-# Delete remote
-git push origin --delete feature-branch-name
-# Delete local
-git branch -d feature-branch-name
-```
+Writing good commit messages is important for collaborative development and maintainability. It will also help you out in the future when you revisit your code. Please refer to [The seven rules of a great Git commit message](https://chris.beams.io/posts/git-commit/#seven-rules) on the guidelines we strive to follow. That being said, as [Zach Holman puts it](https://zachholman.com/posts/git-commit-history/), our "unit of change" is the pull request; it is much more import that your pull request be well written than your individual commits.
 
 ## Reviewing a Pull Request
 
