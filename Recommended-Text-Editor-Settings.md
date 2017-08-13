@@ -1,3 +1,11 @@
+Below are a series of commands to download UCLA Radio's recommended plugins for your text editor. This will making developing and contributing your pull request much easier!
+
+## Atom
+```shell
+apm install linter-eslint prettier-atom
+```
+
+## Linters
 [Linters](https://en.wikipedia.org/wiki/Lint_(software)) are cool little programs that find style errors and bugs in your code. In order keep your code clean, we highly recommend you install them and use them while coding, because we won’t accept your pull request unless it adheres to our style guidelines. Linters can be added in many different places in your workflow, but our recommendation is to integrate them directly into your text editor. Both [Atom](https://atom.io) and [Sublime](http://www.sublimetext.com) have plugins for most linters.
 
 ### Atom Setup
